@@ -1,0 +1,59 @@
+#root {
+  /* chọn phần tử có id="root" (React mount vào đây trong index.html) */
+  max-width: 1280px; /* giới hạn chiều rộng tối đa là 1280px (giúp nội dung không bị quá to trên màn hình rộng) */
+  margin: 0 auto; /* căn giữa nội dung theo chiều ngang (auto 2 bên) */
+  padding: 2rem; /* thêm khoảng đệm 2rem (~32px) xung quanh */
+  text-align: center; /* căn giữa text bên trong theo chiều ngang */
+}
+
+.logo {
+  /* class dùng cho logo (hình React và Vite trong trang mặc định) */
+  height: 6em; /* đặt chiều cao 6em (6 lần chiều cao font mặc định) */
+  padding: 1.5em; /* thêm khoảng đệm 1.5em quanh logo */
+  will-change: filter; /* tối ưu hiệu năng: báo trình duyệt sắp thay đổi filter để render mượt hơn */
+  transition: filter 300ms; /* thêm hiệu ứng chuyển mượt khi filter thay đổi trong 300ms */
+}
+
+.logo:hover {
+  /* khi trỏ chuột vào logo */
+  filter: drop-shadow(
+    0 0 2em #646cffaa
+  ); /* thêm hiệu ứng đổ bóng sáng xanh tím (Vite màu đặc trưng) */
+}
+
+.logo.react:hover {
+  /* khi trỏ vào logo có class "react" (logo React) */
+  filter: drop-shadow(
+    0 0 2em #61dafbaa
+  ); /* đổ bóng màu xanh nhạt (màu của React logo) */
+}
+
+@keyframes logo-spin {
+  /* định nghĩa animation tên là logo-spin */
+  from {
+    /* điểm bắt đầu */
+    transform: rotate(0deg); /* xoay từ góc 0 độ */
+  }
+  to {
+    /* điểm kết thúc */
+    transform: rotate(360deg); /* xoay đủ 1 vòng (360 độ) */
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* chỉ chạy nếu người dùng KHÔNG bật chế độ "giảm chuyển động" (accessibility setting) */
+  a:nth-of-type(2) .logo {
+    /* chọn logo nằm trong thẻ <a> thứ 2 (mặc định là logo React) */
+    animation: logo-spin infinite 20s linear; /* gán animation xoay vô hạn, 1 vòng 20s, tốc độ đều (linear) */
+  }
+}
+
+.card {
+  /* class cho thẻ chứa nội dung (card) */
+  padding: 2em; /* thêm khoảng đệm 2em (32px) bên trong card */
+}
+
+.read-the-docs {
+  /* class cho dòng “Click on the Vite and React logos to learn more” */
+  color: #888; /* đổi màu chữ thành xám nhạt (#888) */
+}

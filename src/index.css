@@ -1,0 +1,74 @@
+:root {
+  /* Vùng gốc, chứa các quy định mặc định cho toàn trang */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif; /* Font chữ mặc định */
+  line-height: 1.5; /* Chiều cao dòng chữ = 1.5 lần kích thước font */
+  font-weight: 400; /* Độ đậm chữ bình thường */
+
+  color-scheme: light dark; /* Cho phép tự chuyển sáng/tối nếu trình duyệt hỗ trợ */
+  color: rgba(255, 255, 255, 0.87); /* Màu chữ trắng mờ nhẹ */
+  background-color: #242424; /* Màu nền xám đen (chế độ dark mặc định) */
+
+  font-synthesis: none; /* Không tự tạo font nghiêng/đậm nếu thiếu */
+  text-rendering: optimizeLegibility; /* Làm mượt hiển thị chữ cho dễ đọc */
+  -webkit-font-smoothing: antialiased; /* Làm mịn chữ trên trình duyệt WebKit (Chrome, Safari) */
+  -moz-osx-font-smoothing: grayscale; /* Làm mịn chữ trên Firefox (macOS) */
+}
+
+a {
+  /* Quy định chung cho thẻ liên kết <a> */
+  font-weight: 500; /* Chữ hơi đậm hơn một chút */
+  color: #646cff; /* Màu tím xanh nhạt */
+  text-decoration: inherit; /* Giữ kiểu gạch chân giống nơi bao quanh */
+}
+a:hover {
+  color: #535bf2;
+} /* Khi rê chuột qua, đổi sang xanh đậm hơn */
+
+body {
+  margin: 0; /* Xóa khoảng trắng mặc định của body */
+  display: flex; /* Dùng flexbox để dễ căn giữa nội dung */
+  place-items: center; /* Căn giữa theo cả chiều ngang và dọc */
+  min-width: 320px; /* Đảm bảo chiều ngang tối thiểu để hiển thị đẹp */
+  min-height: 100vh; /* Chiều cao tối thiểu = chiều cao màn hình */
+}
+
+h1 {
+  font-size: 3.2em; /* Tăng kích cỡ chữ h1 lên 3.2 lần font cơ bản */
+  line-height: 1.1; /* Giảm khoảng cách giữa các dòng h1 cho gọn */
+}
+
+button {
+  border-radius: 8px; /* Bo tròn góc nhẹ */
+  border: 1px solid transparent; /* Viền mảnh, mặc định trong suốt */
+  padding: 0.6em 1.2em; /* Khoảng đệm trong nút (trên/dưới, trái/phải) */
+  font-size: 1em; /* Kích cỡ chữ bình thường */
+  font-weight: 500; /* Chữ đậm nhẹ */
+  font-family: inherit; /* Dùng cùng font với toàn trang */
+  background-color: #1a1a1a; /* Màu nền đen đậm */
+  cursor: pointer; /* Khi rê chuột sẽ thành bàn tay */
+  transition: border-color 0.25s; /* Hiệu ứng mượt khi đổi màu viền */
+}
+button:hover {
+  border-color: #646cff;
+} /* Khi hover, viền nút đổi màu xanh */
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color; /* Khi bấm Tab chọn nút, viền sáng để người dùng thấy */
+}
+
+@media (prefers-color-scheme: light) {
+  /* Nếu trình duyệt đang ở chế độ sáng (light mode) */
+  :root {
+    color: #213547; /* Đổi chữ thành màu đen đậm */
+    background-color: #ffffff; /* Nền trắng */
+  }
+  a:hover {
+    color: #747bff;
+  } /* Khi hover link, đổi sang xanh sáng */
+  button {
+    background-color: #f9f9f9;
+  } /* Nút sáng màu hơn */
+}
+
+/* ⚡ Nạp toàn bộ class tiện ích của Tailwind CSS */
+@import "tailwindcss"; /* Giúp dùng được các class như bg-slate-900, text-white,... */

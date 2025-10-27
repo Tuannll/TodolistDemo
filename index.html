@@ -1,0 +1,16 @@
+<!doctype html>                               <!-- Khai báo loại tài liệu HTML5, giúp trình duyệt hiểu cú pháp mới -->
+<html lang="en">                              <!-- Mở thẻ HTML, ngôn ngữ trang là tiếng Anh -->
+  <head>                                      <!-- Phần đầu: chứa thông tin cấu hình của trang (meta, tiêu đề, link,...) -->
+    <meta charset="UTF-8" />                  <!-- Đặt bảng mã ký tự là UTF-8 (hiển thị được tiếng Việt, ký tự đặc biệt,...) -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />  <!-- Gắn icon nhỏ (favicon) hiển thị trên tab trình duyệt, file nằm ở public/vite.svg -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Giúp trang hiển thị đẹp trên mọi màn hình (responsive cho mobile, tablet,...) -->
+    <title>Todolist</title>                   <!-- Tiêu đề hiển thị ở tab trình duyệt -->
+  </head>
+
+  <body>                                      <!-- Phần thân: nơi hiển thị nội dung web -->
+    <div id="root"></div>                     <!-- “Ổ cắm” để React gắn toàn bộ ứng dụng vào đây -->
+    
+    <script type="module" src="/src/main.jsx"></script><!-- Nạp file main.jsx (React khởi động từ đây)
+                                                    type="module": cho phép dùng cú pháp import/export của ES6 -->
+  </body>
+</html>                                       <!-- Kết thúc tài liệu HTML -->
